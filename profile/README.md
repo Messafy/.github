@@ -10,4 +10,6 @@ The platform is developed with a modern architecture that separates the user-fac
 
 At Messafy, privacy and security are not optional features; they are fundamental principles. We are committed to protecting user data, building transparent systems, and continuously improving the platform to deliver a dependable space for personal notes and ideas.
 
+Messafy is an independent project developed and maintained by a single developer. Building and running the platform involves ongoing costs, including cloud infrastructure, hosting, databases, domain registration, and other essential services. Every contribution, no matter how small, helps cover infrastructure costs and allows the project to keep growing and improving. **[Support Messafy on Ko-fi](https://ko-fi.com/luispiquinrey)**
+
 © Messafy. All rights reserved.
