@@ -14,6 +14,8 @@
 
   Messafy is an independent project developed and maintained by a single developer. Building and running the platform involves ongoing costs, including cloud infrastructure, hosting, databases, domain registration, and other essential services. Every contribution, no matter how small, helps cover infrastructure costs and allows the project to keep growing and improving. **[Support Messafy on Ko-fi](https://ko-fi.com/luispiquinrey)**
 
+  You can also support the project by collecting **Messafy 3D**, a series of 3D collectible editions of the Messafy icon. Every piece directly helps fund the platform. **[View Messafy 3D on OpenSea](https://opensea.io/assets/base/0x822d9A7C125dF75eb9DFFbA32A9607094CC99AF1/1)**
+
   ## Credits
 
   Promo video music: "Curious Background Music" by [Sonican](https://pixabay.com/users/sonican-38947841/) on [Pixabay](https://pixabay.com/music/).
