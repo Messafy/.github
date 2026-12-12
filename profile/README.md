@@ -4,7 +4,7 @@
 
   Our mission is to make personal knowledge management simple, accessible, and secure. Messafy combines an intuitive user experience with a robust technical foundation, allowing users to create, edit, organize, and manage their notes efficiently. Every design and engineering decision is guided by clarity, usability, and respect for user privacy.
 
-  https://github.com/user-attachments/assets/ca1a560c-e524-4578-9230-77e4c37b42f7
+https://github.com/user-attachments/assets/cea03ee9-7242-470e-8797-1bcda441daec
 
   The platform is developed with a modern architecture that separates the user-facing application from the backend services responsible for authentication, data management, and security. The frontend is built with React and Vite, while the backend uses Spring Boot, Java, and MongoDB to provide a scalable and maintainable API. This structure allows Messafy to evolve while maintaining a dependable experience for its users.
 
